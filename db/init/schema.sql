@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS posts (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  post TEXT,
+  photourl TEXT,
+  image_blob LONGBLOB
+);
